@@ -53,6 +53,12 @@
                 android:gravity="center"
                 android:textSize="18sp" />
         </LinearLayout>
+
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:id="@+id/bottom_navigation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:menu="@menu/bottom_menu" />
     </LinearLayout>
 
     <!-- Menú lateral -->
